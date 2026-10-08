@@ -91,7 +91,7 @@
         "dir": { "type": "string" },
         "draft_md": { "type": "boolean", "default": true },
         "tsv": { "type": "boolean", "default": true },
-        "round_to": { "type": "number", "default": 0.25 },
+        "round_to": { "type": "number", "default": 1 },
         "rows_per_week": {
           "type": "array",
           "items": { "type": "integer", "minimum": 1 },
