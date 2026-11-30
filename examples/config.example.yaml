@@ -22,11 +22,9 @@ hours:
     - kind: fhr-txt
       path_glob: "~/work/attendance/*-出勤資料.txt"
   fallback_weekly: 40
-  lunch_hours: 1
   count_as_work:             # 這些假別當整天上班
     - remote_work
     - forgot_punch
-    - training_leave
 
 evidence:
   tracker:
@@ -55,7 +53,7 @@ output:
   dir: "~/work/timesheet"
   draft_md: true
   tsv: true
-  round_to: 0.25
+  round_to: 1
   rows_per_week: [4, 6]
   sheet:
     enabled: false
